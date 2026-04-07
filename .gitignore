@@ -1,0 +1,23 @@
+# Dépendances (Trop lourd pour GitHub)
+node_modules/
+.pnp
+.pnp.js
+
+# Environnement (Contient tes clés secrètes si tu en ajoutes plus tard)
+.env
+.env.local
+.env.development.local
+
+# Base de données (On ne partage pas ses dépenses personnelles !)
+server/database.sqlite
+
+# Production (Fichiers générés automatiquement)
+client/dist/
+dist/
+build/
+
+# Logs et divers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store

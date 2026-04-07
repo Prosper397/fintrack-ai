@@ -1,0 +1,10 @@
+{
+    "Alimentation": ["resto", "burger", "pizza", "mcdo", "courses", "supermarché",
+    "boulangerie", "kebab", "café", "restaurant"],
+    "Transport": ["essence", "total", "uber", "train", "sncf", "bus", "parking",
+    "péage", "voiture", "taxi"],
+    "Loisirs": ["netflix", "cinéma", "sport", "jeux", "concert", "spotify",
+    "théâtre", "musée"],
+    "Logement": ["loyer", "edf", "eau", "assurance", "meuble", "ikea", "castorama",
+    "loyer", "internet"]
+}
